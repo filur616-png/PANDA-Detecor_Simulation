@@ -36,9 +36,9 @@ When combining multiple detectors, duplicated code may need to be reviewed and c
 
 ## Geometry and Materials
 
-The aim has been to reproduce the detector geometries, materials, dimensions and other relevant properties as closely as possible to the actual PANDA detector components, using the available technical documentation.
+The aim has been to reproduce the detector geometries, materials, dimensions and other relevant properties as closely as possible to the actual PANDA detector components, based on the available technical documentation. However, the implemented detector geometries are highly simplified representations of the actual components and do not capture all details of the real detector.
 
-In some cases, adjustments to material definitions or geometrical dimensions have been necessary to ensure that the geometries can be constructed correctly and that the simulations run as intended. Such deviations should be considered when interpreting the simulation results.
+In some cases, adjustments to material definitions or geometrical dimensions have also been necessary to ensure that the geometries can be constructed correctly and that the simulations run as intended. Such simplifications and deviations should be taken into account when interpreting the simulation results.
 
 
 
